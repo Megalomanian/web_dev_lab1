@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>登录结果</title>
+</head>
+<body>
+<h2>登录结果</h2>
+
+<div th:if="${success}">
+    登录成功，欢迎你：<span th:text="${username}"></span>
+</div>
+<div th:if="${!success}" style="color:red">
+    登录失败：用户名和密码不一致
+</div>
+
+<a href="/login">返回登录</a>
+</body>
+</html>

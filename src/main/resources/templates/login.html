@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>登录</title>
+</head>
+<body>
+<h2>登录</h2>
+
+<form method="post" action="/loginCheck" th:object="${loginForm}">
+    <div>
+        用户名：<input type="text" th:field="*{username}">
+        <span style="color:red" th:if="${#fields.hasErrors('username')}" th:errors="*{username}"></span>
+    </div>
+    <div>
+        密码：<input type="password" th:field="*{password}">
+        <span style="color:red" th:if="${#fields.hasErrors('password')}" th:errors="*{password}"></span>
+    </div>
+    <button type="submit">登录</button>
+</form>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>注册信息</title>
+</head>
+<body>
+<h2>注册成功（示例：直接回显信息）</h2>
+
+<ul>
+    <li>用户名：<span th:text="${form.username}"></span></li>
+    <li>性别：<span th:text="${form.gender==1?'男':'女'}"></span></li>
+    <li>年龄：<span th:text="${form.age}"></span></li>
+    <li>籍贯：<span th:text="${form.province}"></span></li>
+    <li>邮箱：<span th:text="${form.email}"></span></li>
+    <li>爱好：<span th:text="${form.hobbies}"></span></li>
+</ul>
+
+<a href="/register">返回注册</a>
+</body>
+</html>
